@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+# Note: dist/ is NOT ignored so users can install from GitHub without building
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+coverage/
+.nyc_output/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# E2E test logs
+logs/

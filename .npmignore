@@ -1,0 +1,45 @@
+# Source files (users get dist/ instead)
+src/
+examples/
+test/
+tests/
+
+# Config files
+rollup.config.js
+tsconfig.json
+.eslintrc.js
+.eslintrc.json
+.prettierrc
+.prettierrc.json
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# Documentation (keep README.md)
+CONTRIBUTING.md
+CHANGELOG.md
+ARCHITECTURE.md
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Development
+node_modules/
+*.log
+logs/
+coverage/
+.nyc_output/
+
+# Temporary
+*.tmp
+*.temp
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
