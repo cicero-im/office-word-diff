@@ -32,5 +32,9 @@ coverage/
 *.temp
 .cache/
 
+# Local editor metadata
+.cursor/
+.specstory/
+
 # E2E test logs
 logs/
