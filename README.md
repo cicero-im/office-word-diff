@@ -5,6 +5,7 @@ A library for applying word-level text diffs to Microsoft Word documents using t
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 
 > **Note:** This library is experimental and has not been thoroughly tested in production environments. Use at your own risk and please report any issues you encounter.
+> **Project history**: This library was extracted from a private codebase and open-sourced as a standalone project in Jan 2026.
 
 ## Requirements
 
